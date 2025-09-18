@@ -1,0 +1,30 @@
+.main_hero {
+  margin-top: 96px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  max-width: 714px;
+}
+
+.hero_but {
+  width: 200px;
+  height: 41px;
+  color: white;
+  background-color: #007aff;
+  border-radius: 100px;
+}
+
+.hero_but1 {
+  width: 200px;
+  height: 41px;
+  color: white;
+  background-color: #00c7be;
+  border-radius: 100px;
+}
+
+.btn_cont {
+  margin-top: 78px;
+  display: flex;
+  justify-content: space-between;
+}

@@ -74,6 +74,11 @@ h6 {
   isolation: isolate;
 }
 
+* {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
 ul {
   list-style-type: none;
 }

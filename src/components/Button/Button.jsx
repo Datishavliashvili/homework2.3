@@ -1,5 +1,5 @@
 function Button() {
-  return <h1>hello button</h1>;
+  return;
 }
 
 export default Button;

@@ -1,5 +1,5 @@
 function Navigation() {
-  return <h1>hello</h1>;
+  return;
 }
 
 export default Navigation;

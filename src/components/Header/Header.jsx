@@ -6,13 +6,11 @@ function Header() {
   return (
     <div className={styles.header}>
       <img src="/img/Startup 3.svg" alt="" />
-      <div>
-        <ul className={styles.nav_bar}>
-          {Nav_array.map((eachElement) => (
-            <li>{eachElement}</li>
-          ))}
-        </ul>
-      </div>
+      <ul className={styles.nav_bar}>
+        {Nav_array.map((eachElement) => (
+          <li>{eachElement}</li>
+        ))}
+      </ul>
     </div>
   );
 }

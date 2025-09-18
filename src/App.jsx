@@ -8,11 +8,11 @@ import "./global.css";
 function App() {
   return (
     <div>
-      <Header />;
-      <Navigation />;
-      <Hero />;
-      <Button />;
-      <Card />;
+      <Header />
+      <Hero />
+      <Button />
+      <Card />
+      <Navigation />
     </div>
   );
 }
