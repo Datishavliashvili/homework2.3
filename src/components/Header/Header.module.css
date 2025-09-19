@@ -7,3 +7,10 @@
   display: flex;
   gap: 47px;
 }
+ul {
+  color: #15143966;
+}
+
+li {
+  cursor: pointer;
+}

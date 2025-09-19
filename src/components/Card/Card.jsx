@@ -1,4 +1,4 @@
-import { Linter } from "eslint";
+import styles from "./Card.module.css";
 
 function Card() {
   const Card_array = [
@@ -8,7 +8,7 @@ function Card() {
   ];
 
   return (
-    <ul>
+    <ul className={styles.card_cont}>
       {Card_array.map((eachElement) => (
         <li>{eachElement}</li>
       ))}

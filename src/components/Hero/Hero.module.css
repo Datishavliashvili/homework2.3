@@ -1,10 +1,24 @@
 .main_hero {
   margin-top: 96px;
   display: flex;
-  justify-content: center;
-  align-items: center;
+  /* justify-content: center;
+  align-items: center; */
   flex-direction: column;
   max-width: 714px;
+}
+
+p {
+  color: #15143966;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 32px;
+}
+
+h1 {
+  color: #1e0e62;
+  font-weight: 700;
+  font-size: 58px;
+  line-height: 70px;
 }
 
 .hero_but {
@@ -13,9 +27,13 @@
   color: white;
   background-color: #007aff;
   border-radius: 100px;
+  cursor: pointer;
+  border: none;
 }
 
 .hero_but1 {
+  cursor: pointer;
+  border: none;
   width: 200px;
   height: 41px;
   color: white;
@@ -24,6 +42,7 @@
 }
 
 .btn_cont {
+  width: 100%;
   margin-top: 78px;
   display: flex;
   justify-content: space-between;

@@ -1,0 +1,13 @@
+.card_cont {
+  display: flex;
+  gap: 172px;
+  max-width: 1028px;
+  margin-top: 112px;
+  color: #15143966;
+}
+
+ul {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 22px;
+}
